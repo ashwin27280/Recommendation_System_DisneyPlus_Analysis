@@ -164,7 +164,8 @@ The Home page acts as the entry point to the dashboard and provides users with t
 * Improves dashboard navigation and usability
 * Establishes the analytical objective before presenting detailed insights
 
-![Home](Home%20Page%201.png)
+<img width="1078" height="669" alt="Home Page 1" src="https://github.com/user-attachments/assets/2e10b4f6-3e03-40c0-918b-87a18cf579cc" />
+
 
 ---
 
@@ -220,7 +221,8 @@ Highlights the most represented genres within the catalog.
 * Supports content portfolio and acquisition decisions
 * Provides a high-level performance view for stakeholders
 
-![Performance](Performance%20Page%202.png)
+<img width="1075" height="663" alt="Performance Page 2" src="https://github.com/user-attachments/assets/e7b06854-eac0-4f84-bc15-72b29b6cd1ee" />
+
 
 ---
 
@@ -282,7 +284,7 @@ Ranks TV shows according to the number of seasons, helping identify long-running
 * Highlights high-performing genres
 * Identifies successful long-running TV franchises
 
-![Discovery](Discovery%20Page%203.png)
+<img width="1080" height="674" alt="Discovery Page 3" src="https://github.com/user-attachments/assets/20c11424-b0fd-4fed-9b02-e868c2a88264" />
 
 ---
 
@@ -341,7 +343,7 @@ A donut chart provides a visual breakdown of the catalog across runtime categori
 * Supports content segmentation
 * Helps identify quality patterns across genres and runtimes
 
-![Catalog Insights](Catalog%20Insights%20Page%204.png)
+<img width="1076" height="671" alt="Catalog Insights Page 4" src="https://github.com/user-attachments/assets/29aefe87-6646-46ef-b692-6470de2a92b3" />
 
 ---
 
