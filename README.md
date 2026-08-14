@@ -1,4 +1,4 @@
-# 🎬 Disney+ Content Intelligence Dashboard – Streaming Catalog & Content Analytics
+# Disney+ Content Intelligence Dashboard – Streaming Catalog & Content Analytics
 
 An end-to-end **Power BI content analytics project** designed to analyze the Disney+ streaming catalog and deliver actionable insights across **content performance, audience engagement, catalog composition, genre trends, production regions, and content discovery**.
 
@@ -8,37 +8,28 @@ The project combines **Python-based data cleaning and exploratory analysis, cont
 
 ## 📌 Project Overview
 
-Streaming platforms need to continuously understand their content portfolio to identify high-performing titles, discover underappreciated content, evaluate catalog diversity, and understand how audience engagement relates to content quality.
+This project analyzes **1,251 Disney+ titles** across movies and TV shows to understand catalog growth, content quality, popularity, genre distribution, and audience engagement.
 
-This project analyzes a curated Disney+ content dataset containing **1,251 titles across 13 attributes**, including IMDb ratings, IMDb votes, TMDB popularity, TMDB scores, genres, runtime, seasons, release year, and production country.
+The analysis answers key questions such as:
 
-The analysis answers business questions such as:
-
-* How has the Disney+ catalog evolved over time?
-* What proportion of the catalog consists of movies vs. TV shows?
-* Which genres have the strongest representation?
-* Which titles have high popularity but relatively low recognition?
-* Which content can be considered potential "hidden gems"?
-* How aligned are IMDb ratings and TMDB scores across genres?
-* Which countries contribute most to the catalog?
-* Which TV shows have the highest number of seasons?
-* How does runtime relate to catalog composition and quality?
+* How is the catalog distributed between movies and shows?
+* Which genres and countries contribute the most content?
+* Which titles are highly popular or underrated?
+* How do IMDb and TMDB scores compare?
+* Which TV shows have the most seasons?
+* How is content distributed by runtime?
 
 ---
 
 ## 🎯 Business Objectives
 
-* Monitor the overall size and composition of the Disney+ content catalog
-* Compare **movies vs. TV shows** across the platform
-* Analyze **IMDb ratings, IMDb votes, and TMDB popularity**
-* Identify **trending and high-popularity content**
-* Discover **underappreciated / hidden-gem titles**
-* Evaluate content performance across different genres
-* Analyze catalog contribution by production country
-* Understand runtime distribution across the catalog
-* Compare IMDb and TMDB scoring patterns
-* Identify long-running TV shows using season-level analysis
-* Support data-driven content acquisition, promotion, and discovery decisions
+* Monitor overall catalog performance
+* Compare Movies vs TV Shows
+* Analyze IMDb ratings, votes, and TMDB popularity
+* Identify trending and underrated content
+* Evaluate genre and country-wise performance
+* Analyze runtime and TV season patterns
+* Support data-driven content and promotion decisions
 
 ---
 
@@ -48,71 +39,39 @@ The cleaned dataset contains:
 
 * **1,251 titles**
 * **13 attributes**
-* **2 content types:** Movies and Shows
+* **2 content types**
 * **18 genres**
 * **30 production countries**
-* Release years ranging from **1938 to 2023**
+* Release years from **1938–2023**
 
 ### Key Fields
 
-| Field                | Description                    |
-| -------------------- | ------------------------------ |
-| `id`                 | Unique title identifier        |
-| `title`              | Movie or TV show title         |
-| `type`               | Movie or TV show               |
-| `description`        | Content description            |
-| `release_year`       | Original release year          |
-| `runtime`            | Runtime in minutes             |
-| `seasons`            | Number of seasons for TV shows |
-| `imdb_score`         | IMDb rating                    |
-| `imdb_votes`         | Number of IMDb votes           |
-| `tmdb_popularity`    | TMDB popularity score          |
-| `tmdb_score`         | TMDB rating                    |
-| `genre`              | Primary genre classification   |
-| `production_country` | Production country             |
-
-The dataset was cleaned and prepared using Python before being used for dashboard development.
+`title`, `type`, `release_year`, `runtime`, `seasons`, `imdb_score`, `imdb_votes`, `tmdb_popularity`, `tmdb_score`, `genre`, `production_country`
 
 ---
 
 ## 🧹 Data Preparation & EDA
 
-The initial data preparation was performed using **Python and Pandas**.
+Python and Pandas were used for:
 
-The EDA workflow included:
-
-* Loading title and credit datasets
-* Exploring dataset structure and data types
-* Identifying missing values
-* Visualizing missing-data patterns
-* Handling list-based genre and production-country fields
-* Investigating missing season values
-* Treating missing season values as `0` for movies
-* Removing incomplete records
-* Exporting the cleaned dataset for downstream analysis
-
-The final cleaned dataset was saved as:
-
-`titles_Cleaned.csv`
+* Data cleaning and type conversion
+* Missing-value analysis
+* Genre and country transformation
+* Exploratory data analysis
+* Feature preparation
+* Exporting the cleaned dataset to CSV
 
 ---
 
-## 🤖 Content Recommendation Component
+## 🤖 Recommendation System
 
-The project also includes a **content-based recommendation component** implemented in Python.
+A **content-based recommendation system** was developed using:
 
-Movies and TV shows are analyzed separately to generate recommendations based on their descriptions.
+* TF-IDF Vectorization
+* Cosine Similarity
+* Movie and TV-show descriptions
 
-### Recommendation Approach
-
-1. Separate Movies and TV Shows
-2. Convert title descriptions into **TF-IDF vectors**
-3. Calculate similarity between titles using **Cosine Similarity**
-4. Match a user-provided title with the corresponding similarity scores
-5. Rank titles based on similarity
-6. Return the **10 most similar titles**
-
-This adds a recommendation layer to the project beyond traditional descriptive analytics.
+The system recommends the **10 most similar titles** based on content descriptions.
 
 ---
 
@@ -347,130 +306,51 @@ A donut chart provides a visual breakdown of the catalog across runtime categori
 
 ---
 
-## 🛠 Tools & Technologies Used
+## 🛠 Tools & Technologies
 
-### Data Analysis
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-
-### Data Cleaning & EDA
-
-* Missing-value analysis
-* Data transformation
-* Feature cleaning
-* Exploratory data analysis
-
-### Recommendation System
-
-* Scikit-learn
-* TF-IDF Vectorization
-* Cosine Similarity
-
-### Business Intelligence
-
-* Microsoft Power BI
-* DAX
-* Data Modeling
-* Relationships
-* Interactive Slicers
-* KPI Cards
-* Drill-oriented visual analysis
-* Dashboard UX Design
+* **Python** – Data cleaning & EDA
+* **Pandas / NumPy** – Data processing
+* **Matplotlib / Seaborn** – Visualization
+* **Scikit-learn** – Recommendation system
+* **Power BI** – Dashboard & visualization
+* **DAX** – Business calculations
+* **TF-IDF & Cosine Similarity** – Content recommendations
 
 ---
 
-## 📊 Key Dashboard Metrics
+## 📈 Key Insights
 
-The cleaned dataset contains **1,251 titles** distributed across:
-
-* **816 Movies**
-* **435 TV Shows**
-* **18 Genres**
-* **30 Production Countries**
-
-Additional dataset-level metrics include:
-
-* **Average IMDb Score:** ~6.61
-* **Average TMDB Popularity:** ~33.23
-* **Average TMDB Score:** ~6.89
-* **Total IMDb Votes:** ~92.4M
-* **Release Year Range:** 1938–2023
-
-These metrics provide the analytical foundation for the Power BI dashboard.
-
----
-
-## 📈 Business Impact
-
-This project enables stakeholders to:
-
-* Monitor overall catalog performance
-* Understand the composition of movies and TV shows
-* Identify high-performing and highly engaged content
-* Discover potentially overlooked titles
-* Compare content quality across genres
-* Evaluate geographic contribution to the catalog
-* Analyze runtime patterns
-* Identify long-running TV franchises
-* Compare IMDb and TMDB audience signals
-* Support content promotion and discovery strategies
-* Improve data-driven content portfolio decisions
-
----
-
-## 🔍 Key Insights
-
-The analysis reveals several useful patterns across the catalog:
-
-* Movies represent the larger share of the analyzed catalog, while TV shows form a substantial secondary segment.
-* **Comedy and documentation** are among the largest genre categories in the cleaned dataset.
-* The **United States** contributes the majority of titles in the production-country analysis.
-* IMDb and TMDB provide complementary signals for evaluating content quality and popularity.
-* Content with high audience engagement does not always correspond directly to the highest-rated content.
-* Runtime segmentation reveals meaningful differences in how the catalog is distributed across short, medium, and long-form content.
-* Long-running TV franchises stand out clearly when comparing shows by season count.
+* Movies form the larger share of the analyzed catalog.
+* **Comedy and documentation** are among the largest genre categories.
+* The **United States** contributes the highest number of titles.
+* IMDb and TMDB provide complementary quality and popularity signals.
+* Engagement and rating do not always move together.
+* Runtime segmentation reveals different catalog patterns.
+* Long-running TV franchises stand out through season-count analysis.
 
 ---
 
 ## 🧠 Key Learnings
 
-* Building an end-to-end analytics project from raw data to business dashboard
-* Performing structured data cleaning using Python
-* Handling missing values and list-based categorical fields
-* Conducting exploratory data analysis
-* Designing business-focused KPIs
-* Creating interactive Power BI dashboards
-* Using DAX for analytical calculations
-* Building effective dashboard navigation
-* Applying data storytelling principles
-* Designing dark-themed executive dashboards
-* Translating entertainment data into business questions
-* Implementing a content-based recommendation system using TF-IDF and cosine similarity
-* Connecting descriptive analytics with recommendation use cases
+* End-to-end data analytics project development
+* Data cleaning and EDA using Python
+* Power BI data modeling and DAX
+* KPI and dashboard design
+* Business-focused data storytelling
+* Content-based recommendation systems
+* Translating streaming data into business insights
 
 ---
 
 ## 🚀 Future Enhancements
 
-The project can be further enhanced with:
-
-* **Power BI Service deployment**
 * Automated data refresh
-* Real-time or scheduled metadata ingestion
-* Personalized recommendation dashboards
-* User-level recommendation profiles
-* Advanced recommendation models using collaborative filtering
-* Hybrid recommendation combining content similarity and user behavior
-* Popularity prediction
+* Personalized recommendations
+* Hybrid recommendation system
 * Content performance forecasting
-* Genre trend forecasting
-* NLP-based description analysis
-* Sentiment analysis of reviews
-* AI-generated content recommendations
+* Genre trend prediction
+* NLP-based review and description analysis
+* AI-powered content recommendations
 
 ---
 
@@ -481,24 +361,18 @@ Disney-Content-Analytics/
 │
 ├── data/
 │   └── titles_Cleaned.csv
-│
 ├── notebooks/
 │   ├── EDA.ipynb
 │   └── movie_recommender.ipynb
-│
 ├── powerbi/
 │   └── Disney-Hotstar.pbix
-│
 ├── images/
 │   ├── Home Page 1.png
 │   ├── Performance Page 2.png
 │   ├── Discovery Page 3.png
 │   └── Catalog Insights Page 4.png
-│
 └── README.md
 ```
-
----
 
 ## 👤 Author
 
