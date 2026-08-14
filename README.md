@@ -1,4 +1,4 @@
-# Disney+ Content Intelligence Dashboard – Streaming Catalog & Content Analytics
+# Disney+ Content Intelligence Dashboard 
 
 An end-to-end **Power BI content analytics project** designed to analyze the Disney+ streaming catalog and deliver actionable insights across **content performance, audience engagement, catalog composition, genre trends, production regions, and content discovery**.
 
